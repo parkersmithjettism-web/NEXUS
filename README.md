@@ -7,3 +7,8 @@ Featuring a clean interface, organized library, and straightforward navigation, 
 Built with performance, usability, and customization in mind.
 
 Free. No subscriptions. No premium features. No ads.
+
+
+Credits to Devin Nepuane
+
+Credits to Sarthak Chavezz
